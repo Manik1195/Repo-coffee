@@ -14,7 +14,11 @@
             font-family: sans-serif;
         }
         body{
-            background-color: rgb(70, 14, 14);
+             background-color: rgb(70, 14, 14); 
+              /* background-color: black; */
+              /* background-color: #979393; */
+              /* background-color: rgb(17, 153, 108); */
+              /* background-color: rgb(74, 23, 2); */
         }
         .nav{
             display:flex;
@@ -67,6 +71,9 @@
             margin:0 auto;
             margin-top:60px;
         }
+        .left{
+            animation: slide-left 1s;
+        }
         .left h2{
             font-size:30px;
             color:orange;
@@ -116,6 +123,35 @@
 
             
         }
+        .right{
+            animation: slide-right 1s;
+        }
+
+        @keyframes slide-left {
+            from {
+                transform: translateX(-100px);
+                opacity:0;
+                
+            }
+            to{
+                transform: translate(0);
+                opacity:1;
+            }
+        }
+        @keyframes slide-right {
+            from {
+                transform: translateX(100px);
+                opacity:0;
+                
+            }
+            to{
+                transform: translate(0);
+                opacity:1;
+            }
+        }
+        body::-webkit-scrollbar {
+    display: none;
+}
     </style>
 </head>
 <body>
